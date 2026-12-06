@@ -1,6 +1,22 @@
-# BIP 360 · Make the Python reference tests independent of the working directory
+<!-- quantum-contribution
+{
+  "schema": 1,
+  "title": "BIP 360: pruebas desde cualquier directorio",
+  "network": "Bitcoin",
+  "upstream": "bitcoin/bips",
+  "status": "pr_open",
+  "updated": "2026-12-06",
+  "summary": "El ejemplo de BIP 360 localiza sus archivos de prueba a partir de la ruta del script. Antes fallaba desde la raíz del repositorio.",
+  "verification": "Pasaron 16 vectores de construcción y tres pruebas de estructura en tres directorios. La salida coincidió byte por byte con la ejecución original que sí funcionaba.",
+  "pq_relevance": "BIP 360 propone reducir la exposición prolongada de claves. Este cambio hace reproducibles sus pruebas de construcción. Las reglas de P2MR y las firmas quedan fuera del parche.",
+  "patch_url": "https://github.com/coder-otracosa-app/bips/commit/27d0bf44ff9be2ebfba889b04e439ccd8e432e09",
+  "upstream_pr": "https://github.com/bitcoin/bips/pull/2397"
+}
+-->
 
-**Review status** · Published on the contributor fork on 5 December 2026. Local validation passed. Owner review is pending. No pull request is open for this branch.
+# BIP 360: pruebas desde cualquier directorio
+
+**Submission** · Submitted as [bitcoin/bips PR #2397](https://github.com/bitcoin/bips/pull/2397). The PR was open when checked on 6 December 2026.
 
 | Item | Reference |
 | --- | --- |
@@ -59,4 +75,4 @@ The SHA from `git rev-parse HEAD` should match the review commit above. Each run
 
 The merged exit-code fix remains in the baseline. The open spend-vector follow-up changes the specification and spend fixtures. I also checked the three open changes that touch the Python reference and found no patch to this fixture lookup. [Exit-code fix #2380](https://github.com/bitcoin/bips/pull/2380) · [Spend-vector follow-up #2382](https://github.com/bitcoin/bips/pull/2382) · [Reference patches #2387](https://github.com/bitcoin/bips/pull/2387), [#2390](https://github.com/bitcoin/bips/pull/2390), [#2394](https://github.com/bitcoin/bips/pull/2394)
 
-For final review, confirm that running the reference example from the repository root is worth supporting, that the script-relative path matches the checked-in tree, and that the diff stays confined to fixture loading. Before a later submission, recheck `master` and overlapping work, rerun the same validation, and follow the repository's contribution guide. The GitHub branch is available for review and the submission decision stays with the owner. [BIPs contributing guide](https://github.com/bitcoin/bips/blob/master/CONTRIBUTING.md)
+For final review, confirm that running the reference example from the repository root is worth supporting, that the script-relative path matches the checked-in tree, and that the diff stays confined to fixture loading. Before a later submission, recheck `master` and overlapping work, rerun the same validation, and follow the repository's contribution guide. Upstream review is pending. [BIPs contributing guide](https://github.com/bitcoin/bips/blob/master/CONTRIBUTING.md)

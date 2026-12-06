@@ -1,4 +1,20 @@
-# LeanSig: use the latest Criterion estimates in benchmark summaries
+<!-- quantum-contribution
+{
+  "schema": 1,
+  "title": "LeanSig: resultados de la última prueba de rendimiento",
+  "network": "Ethereum",
+  "upstream": "leanEthereum/leanSig",
+  "status": "pr_open",
+  "updated": "2026-12-06",
+  "summary": "El informe de Criterion toma las estimaciones de la última ejecución. Los tiempos de referencia y los cambios relativos dejan de sobrescribir el resultado actual.",
+  "verification": "Tres casos sintéticos pasaron con el parche y dos fallaban antes. Se comprobó el caso con varias referencias y el caso sin una ejecución actual.",
+  "pq_relevance": "LeanSig investiga firmas poscuánticas para Ethereum. El cambio mejora la comparación de mediciones. El algoritmo y su rendimiento quedan fuera del parche.",
+  "patch_url": "https://github.com/coder-otracosa-app/leanSig/commit/e57c99850319f71cdc38768ea36fd0b23cf372a7",
+  "upstream_pr": "https://github.com/leanEthereum/leanSig/pull/68"
+}
+-->
+
+# LeanSig: resultados de la última prueba de rendimiento
 
 **Status:** tested in the cloud; submitted as [LeanSig PR #68](https://github.com/leanEthereum/leanSig/pull/68). Open; not merged.
 
