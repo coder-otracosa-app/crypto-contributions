@@ -1,6 +1,6 @@
 # LeanSig: use the latest Criterion estimates in benchmark summaries
 
-**Status:** tested in the cloud; patch on the contributor fork, ready to submit upstream.
+**Status:** tested in the cloud; submitted as [LeanSig PR #68](https://github.com/leanEthereum/leanSig/pull/68). Open; not merged.
 
 - Upstream: [leanEthereum/leanSig](https://github.com/leanEthereum/leanSig), `main` at `c08a3bae74b0d85379cab72dcbefa4091546ecbb`.
 - Fork: [coder-otracosa-app/leanSig](https://github.com/coder-otracosa-app/leanSig); branch `codex/criterion-latest-estimates`; [patch commit](https://github.com/coder-otracosa-app/leanSig/commit/e57c99850319f71cdc38768ea36fd0b23cf372a7).
